@@ -11,13 +11,13 @@ Collection of sequence sets, published MSAs and generated alignments used in the
 | **BAliBASEv3**          | 386    | Compiled by Robert Edgar. BAliBASE v3.                                                   | Edgar (benchmark), Thompson et al. (2005)      |
 | **PREFABv4**            | 1665   | Compiled by Robert Edgar. PREFAB v4.                                                     | Edgar (benchmark), Edgar (2004)                |
 | **OXBench**             | 274    | Compiled by Robert Edgar. OXBench.                                                       | Edgar (benchmark), Raghava et al. (2003)       |
-| **Arthropods-P450s**    | 281    | Cytochrome P450 gene family (CYP genes) of arthropods.                                   | Charamis et al. (2025)                         |
-| **TreeBASEv1 - AA**     | 622    | Sampled from TreeBASE.                                                                   | Piel et al. (2000)                             |
-| **TreeBASEv1 - DNA**    | 2497   | Sampled from TreeBASE.                                                                   | Piel et al. (2000)                             |
-| **BAliBASE (mdsa_all)** | 498    | Back-translated AA datasets using tBLASTn hits (E-value > 0.001).                        | Carroll et al. (2007)                               |
-| **OXBench (mdsa_all)**  | 276    | Back-translated AA datasets using tBLASTn hits (E-value > 0.001).                        | Carroll et al. (2007)                               |
+| **Arthropods-P450s**    | 257    | Cytochrome P450 gene family (CYP genes) of arthropods.                                   | Charamis et al. (2025)                         |
+| **TreeBASEv1 - AA**     | 621    | Sampled from TreeBASE.                                                                   | Piel et al. (2000)                             |
+| **TreeBASEv1 - DNA**    | 2496   | Sampled from TreeBASE.                                                                   | Piel et al. (2000)                             |
+| **BAliBASE (mdsa_all)** | 495    | Back-translated AA datasets using tBLASTn hits (E-value > 0.001).                        | Carroll et al. (2007)                               |
+| **OXBench (mdsa_all)**  | 273    | Back-translated AA datasets using tBLASTn hits (E-value > 0.001).                        | Carroll et al. (2007)                               |
 | **SMART (mdsa_all)**    | 690    | Back-translated AA datasets using tBLASTn hits (E-value > 0.001).                        | Carroll et al. (2007)                                 |
-| **RobLanf**             | 1839   | Single-locus DNA alignments.                                                             | GitHub: [roblanf/BenchmarkAlignments](https://github.com/roblanf/BenchmarkAlignments)            |
+| **RobLanf**             | 1838   | Single-locus DNA alignments.                                                             | GitHub: [roblanf/BenchmarkAlignments](https://github.com/roblanf/BenchmarkAlignments)            |
 | **PANDIT - AA**             | 6447   | Protein sequence from the Pfam-A database v17                                                             | Whelan et al. (2006)            |
 | **PANDIT - DNA**             | 6447   | Nucleotide sequence derived from the AA sequences.                                                             | Whelan et al. (2006)         |
 
